@@ -1,0 +1,1 @@
+./build/nn_bbox_trt8_cuda: symbol lookup error: ./build/nn_bbox_trt8_cuda: undefined symbol: _ZN2cv4cuda14StreamAccessor10wrapStreamEP11CUstream_st

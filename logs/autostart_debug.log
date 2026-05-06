@@ -1,0 +1,871 @@
+==============================
+[autostart] time: Mon 27 Apr 2026 10:59:13 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-27_22-59-13.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	7089.dart_detect	(04/27/2026 10:59:13 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Mon 27 Apr 2026 11:01:13 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-27_23-01-13.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	10077.dart_detect	(04/27/2026 11:01:13 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Mon 27 Apr 2026 11:04:06 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-27_23-04-06.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2630.dart_detect	(04/27/2026 11:04:07 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Mon 27 Apr 2026 11:33:04 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-27_23-33-05.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	4041.dart_detect	(04/27/2026 11:33:05 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Mon 27 Apr 2026 11:47:48 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-27_23-47-48.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2650.dart_detect	(04/27/2026 11:47:48 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:08 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-08.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2552.dart_detect	(01/01/2000 09:01:08 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 06:41:19 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h/Desktop
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-41-19.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	6780.dart_detect	(04/28/2026 06:41:19 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 06:45:13 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-45-13.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2529.dart_detect	(04/28/2026 06:45:13 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 06:47:34 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-47-34.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	5795.dart_detect	(04/28/2026 06:47:33 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
++ echo ==============================
+==============================
+++ date
++ echo '[autostart] time: Tue 28 Apr 2026 06:49:05 PM CST'
+[autostart] time: Tue 28 Apr 2026 06:49:05 PM CST
+++ whoami
++ echo '[autostart] user: h'
+[autostart] user: h
+++ pwd
++ echo '[autostart] pwd: /home/h'
+[autostart] pwd: /home/h
++ PROJECT_DIR=/home/h/dart_detect
++ EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
++ CONFIG=/home/h/dart_detect/config/vision.yaml
++ LOG_DIR=/home/h/dart_detect/logs
++ export LD_LIBRARY_PATH=/usr/local/cuda-11.4/targets/aarch64-linux/lib:/usr/lib/aarch64-linux-gnu:/home/h/src/opencv/build/lib:/usr/local/cuda-11.4/lib64:
++ LD_LIBRARY_PATH=/usr/local/cuda-11.4/targets/aarch64-linux/lib:/usr/lib/aarch64-linux-gnu:/home/h/src/opencv/build/lib:/usr/local/cuda-11.4/lib64:
++ export DISPLAY=:0
++ DISPLAY=:0
++ export XAUTHORITY=/home/h/.Xauthority
++ XAUTHORITY=/home/h/.Xauthority
++ echo '[autostart] PROJECT_DIR=/home/h/dart_detect'
+[autostart] PROJECT_DIR=/home/h/dart_detect
++ echo '[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda'
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
++ echo '[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml'
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+++ which screen
++ echo '[autostart] screen=/usr/bin/screen'
+[autostart] screen=/usr/bin/screen
++ '[' '!' -x /home/h/dart_detect/build/nn_bbox_trt8_cuda ']'
++ '[' '!' -f /home/h/dart_detect/config/vision.yaml ']'
++ command -v screen
++ screen -ls
++ grep -q dart_detect
++ cd /home/h/dart_detect
+++ date +%Y-%m-%d_%H-%M-%S
++ SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-49-05.screenlog
++ echo '[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-49-05.screenlog'
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-49-05.screenlog
++ echo '[autostart] starting screen...'
+[autostart] starting screen...
++ screen -L -Logfile /home/h/dart_detect/logs/2026-04-28_18-49-05.screenlog -dmS dart_detect bash -lc 'cd '\''/home/h/dart_detect'\'' && '\''/home/h/dart_detect/build/nn_bbox_trt8_cuda'\'' '\''/home/h/dart_detect/config/vision.yaml'\''; echo '\''[screen] program exited with code:'\'' $?; sleep 20'
++ RET=0
++ echo '[autostart] screen ret=0'
+[autostart] screen ret=0
++ sleep 1
++ echo '[autostart] screen list after start:'
+[autostart] screen list after start:
++ screen -ls
+There is a screen on:
+	7985.dart_detect	(04/28/2026 06:49:05 PM)	(Detached)
+1 Socket in /run/screen/S-h.
++ echo '[autostart] done'
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 06:53:51 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h/dart_detect
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-53-51.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	15423.dart_detect	(04/28/2026 06:53:51 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 06:55:41 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_18-55-41.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2339.dart_detect	(04/28/2026 06:55:41 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 07:15:15 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_19-15-15.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2658.dart_detect	(04/28/2026 07:15:15 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 07:32:13 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_19-32-14.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2654.dart_detect	(04/28/2026 07:32:14 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 08:10:25 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_20-10-26.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	3963.dart_detect	(04/28/2026 08:10:26 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 08:18:52 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_20-18-53.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2592.dart_detect	(04/28/2026 08:18:53 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 08:24:57 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_20-24-57.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2553.dart_detect	(04/28/2026 08:24:58 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:07 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_20-28-35.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2597.dart_detect	(04/28/2026 08:28:34 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:05 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-05-58.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2595.dart_detect	(04/28/2026 09:05:57 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 09:19:36 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-19-37.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2654.dart_detect	(04/28/2026 09:19:37 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 09:23:45 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-23-45.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2583.dart_detect	(04/28/2026 09:23:45 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 09:30:45 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-30-46.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2577.dart_detect	(04/28/2026 09:30:46 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 09:41:21 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-41-22.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2598.dart_detect	(04/28/2026 09:41:22 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Tue 28 Apr 2026 09:56:12 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-28_21-56-12.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2560.dart_detect	(04/28/2026 09:56:12 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 04:09:48 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_16-09-48.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2565.dart_detect	(04/29/2026 04:09:48 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 04:57:33 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_16-57-33.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2601.dart_detect	(04/29/2026 04:57:33 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:08 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-08.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2540.dart_detect	(01/01/2000 09:01:08 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 05:13:55 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_17-13-55.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2595.dart_detect	(04/29/2026 05:13:55 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 ==============================
+[autostart] time: Wed 29 Apr 2026 08:18:21 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_20-18-22.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2620.dart_detect	(04/29/2026 08:18:22 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:05 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-05.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2368.dart_detect	(01/01/2000 09:01:05 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 09:14:36 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_21-14-36.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2582.dart_detect	(04/29/2026 09:14:36 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:06 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-06.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2597.dart_detect	(04/29/2026 10:10:38 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:07 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-07.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2378.dart_detect	(01/01/2000 09:01:07 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 11:26:08 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_23-26-08.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2593.dart_detect	(04/29/2026 11:26:09 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 29 Apr 2026 11:58:06 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-29_23-58-07.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2607.dart_detect	(04/29/2026 11:58:07 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:07 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-07.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2552.dart_detect	(01/01/2000 09:01:07 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Thu 30 Apr 2026 08:00:00 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-30_20-00-00.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2592.dart_detect	(04/30/2026 08:00:00 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Thu 30 Apr 2026 08:07:14 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-30_20-07-15.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2600.dart_detect	(04/30/2026 08:07:15 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:04 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-05.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2380.dart_detect	(01/01/2000 09:01:05 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:06 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-30_20-27-44.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2582.dart_detect	(04/30/2026 08:27:45 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Thu 30 Apr 2026 08:52:55 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-30_20-52-56.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2597.dart_detect	(04/30/2026 08:52:56 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Thu 30 Apr 2026 08:56:19 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-04-30_20-56-20.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2625.dart_detect	(04/30/2026 08:56:20 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:06 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-06.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2576.dart_detect	(04/30/2026 11:59:32 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:05 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-05.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2356.dart_detect	(01/01/2000 09:01:04 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:05 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-05.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2410.dart_detect	(05/02/2026 02:05:25 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:10 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-10.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2430.dart_detect	(01/01/2000 09:01:10 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:07:04 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-07-04.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2419.dart_detect	(01/01/2000 09:07:04 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:07 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-07.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2576.dart_detect	(01/01/2000 09:01:08 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Sat 01 Jan 2000 09:01:09 AM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2000-01-01_09-01-09.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2559.dart_detect	(01/01/2000 09:01:09 AM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 06 May 2026 09:29:47 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-05-06_21-29-47.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2636.dart_detect	(05/06/2026 09:29:47 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 06 May 2026 09:41:06 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-05-06_21-41-07.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2629.dart_detect	(05/06/2026 09:41:06 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done
+==============================
+[autostart] time: Wed 06 May 2026 10:12:02 PM CST
+[autostart] user: h
+[autostart] pwd: /home/h
+[autostart] PROJECT_DIR=/home/h/dart_detect
+[autostart] EXECUTABLE=/home/h/dart_detect/build/nn_bbox_trt8_cuda
+[autostart] CONFIG=/home/h/dart_detect/config/vision.yaml
+[autostart] screen=/usr/bin/screen
+[autostart] SCREEN_LOG=/home/h/dart_detect/logs/2026-05-06_22-12-02.screenlog
+[autostart] starting screen...
+[autostart] screen ret=0
+[autostart] screen list after start:
+There is a screen on:
+	2574.dart_detect	(05/06/2026 10:12:02 PM)	(Detached)
+1 Socket in /run/screen/S-h.
+[autostart] done

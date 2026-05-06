@@ -1,0 +1,274 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch, z_filter=(0.5, 50)
+[Camera] Opening device 0 api=200
+[Camera] OK. Frame=1280x720
+[TensorRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[TRT] Binding 0 name=images is_input=1 dims=[1x3x640x640]
+[TRT] Binding 1 name=output0 is_input=0 dims=[1x5x8400]
+[TRT] Final input dims: [1x3x640x640]
+[TRT] Final output dims: [1x5x8400]
+[TRT] input bytes=4915200, output bytes=168000, output_count=42000
+[TRT] Detector initialized.
+[Serial] Opened /dev/gimbal @115200
+[Main] Started.
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=14 bbox_h=23 z_from_w=8.62969 z_from_h=5.22349 z=6.92659
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=13 bbox_h=23 z_from_w=9.29351 z_from_h=5.22349 z=7.2585
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=11 bbox_h=23 z_from_w=10.9832 z_from_h=5.22349 z=8.10336
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=21 bbox_h=18 z_from_w=5.75312 z_from_h=6.67445 z=6.21379
+[TargetSend] count=2 z1=8.10336 ex1=-634.5 ey1=-315.5 z2=6.21379 ex2=-35.5 ey2=174 raw_det=2
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=9 bbox_h=23 z_from_w=13.424 z_from_h=5.22349 z=9.32372
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=11 bbox_h=23 z_from_w=10.9832 z_from_h=5.22349 z=8.10336
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=11 bbox_h=21 z_from_w=10.9832 z_from_h=5.72096 z=8.3521
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=15 bbox_h=20 z_from_w=8.05437 z_from_h=6.00701 z=7.03069
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=19 z_from_w=5.49162 z_from_h=6.32317 z=5.90739
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=18 bbox_h=22 z_from_w=6.71198 z_from_h=5.46092 z=6.08645
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=19 z_from_w=5.25285 z_from_h=6.32317 z=5.78801
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=21 z_from_w=5.25285 z_from_h=5.72096 z=5.48691
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+[TargetSend] count=0 z1=0 ex1=0 ey1=0 z2=0 ex2=0 ey2=0 raw_det=0
+Gdk-[1;32mMessage[0m: [34m09:05:37.149[0m: nn_bbox_trt8_cuda: Fatal IO error 0 (Success) on X server :0.
+

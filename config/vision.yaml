@@ -1,0 +1,64 @@
+%YAML:1.0
+
+camera:
+  device_id: 0
+  width: 1280
+  height: 720
+  fps: 30
+  use_v4l2: 1
+  auto_exposure: 0
+  exposure: 0.001
+
+camera_intrinsic:
+  camera_matrix: [2013.593369, 0.000000, 300.981506,
+                  0.000000, 2002.336224, 159.542059,
+                  0.000000, 0.000000, 1.000000]
+
+  dist_coeffs: [0.441050, -31.812006, 0.009911, 0.012464, 0.000000]
+
+serial:
+  device: "/dev/gimbal"
+  baudrate: 115200
+  send_every_n_frames: 10
+  reconnect_interval_ms: 1000
+
+detector:
+  engine_path: "/home/h/dart_detect/best.engine"
+  input_width: 640
+  input_height: 640
+  output_layout: "yolo_5_ch"
+  bbox_format: "cxcywh"
+  coords_normalized: 0
+  conf_threshold: 0.35
+  nms_threshold: 0.45
+  max_detections: 8400
+  target_class_id: -1
+
+pose:
+  method: "intrinsic_bbox"
+
+  # bbox 对应目标的真实尺寸，单位 m
+  target_width_m: 0.060
+  target_height_m: 0.060
+
+  # 兜底经验估距
+  k_distance: 340.0
+
+  min_bbox_size_px: 2.0
+  max_distance_m: 80.0
+
+  # 新增：只有 z 满足 min_z < z < max_z 才发送给下位机
+  min_z: 0.5
+  max_z: 50.0
+
+direction:
+  method: "pixel_center"
+  deadzone_x_px: 8.0
+  deadzone_y_px: 8.0
+  deadzone_x_m: 0.02
+  deadzone_y_m: 0.02
+
+debug:
+  show_image: 1
+  draw_result: 1
+  print_log: 1

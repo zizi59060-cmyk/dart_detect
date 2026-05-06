@@ -1,0 +1,320 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch
+[Camera] Opening device 0 api=200
+[Camera] OK. Frame=1280x720
+[TensorRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[TRT] Binding 0 name=images is_input=1 dims=[1x3x640x640]
+[TRT] Binding 1 name=output0 is_input=0 dims=[1x5x8400]
+[TRT] Final input dims: [1x3x640x640]
+[TRT] Final output dims: [1x5x8400]
+[TRT] input bytes=4915200, output bytes=168000, output_count=42000
+[TRT] Detector initialized.
+[Serial] Opened /dev/gimbal @115200
+[Main] Started.
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=19 bbox_h=18 z_from_w=6.35872 z_from_h=6.67445 z=6.51658
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=21 bbox_h=21 z_from_w=5.75312 z_from_h=5.72096 z=5.73704
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=24 bbox_h=24 z_from_w=5.03398 z_from_h=5.00584 z=5.01991
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=22 z_from_w=5.25285 z_from_h=5.46092 z=5.35688
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=22 z_from_w=5.25285 z_from_h=5.46092 z=5.35688
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=22 z_from_w=5.25285 z_from_h=5.46092 z=5.35688
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=21 bbox_h=22 z_from_w=5.75312 z_from_h=5.46092 z=5.60702
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ld score=0.907312 xyz=(0.380528, 0.765776, 5.47627) intrinsic=1 bbox=(430, 428, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=22 z_from_w=5.25285 z_from_h=5.46092 z=5.35688
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=21 bbox_h=22 z_from_w=5.75312 z_from_h=5.46092 z=5.60702
+[Target] dist=5.60702 dir=ld score=0.913677 xyz=(0.363023, 0.924022, 5.60702) intrinsic=1 bbox=(420, 475, 21, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=21 bbox_h=22 z_from_w=5.75312 z_from_h=5.46092 z=5.60702
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=20 bbox_h=21 z_from_w=6.04078 z_from_h=5.72096 z=5.88087
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=24 bbox_h=24 z_from_w=5.03398 z_from_h=5.00584 z=5.01991
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[Target] dist=5.12935 dir=ld score=0.919063 xyz=(0.434672, 2.06184, 5.12935) intrinsic=1 bbox=(397, 643, 23, 24)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[Target] lost
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=24 z_from_w=5.25285 z_from_h=5.00584 z=5.12935
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        

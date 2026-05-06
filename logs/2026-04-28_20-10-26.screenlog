@@ -1,0 +1,19 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch
+[Camera] Opening device 0 api=200
+[Camera] OK. Frame=1280x720
+[TensorRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[TRT] Binding 0 name=images is_input=1 dims=[1x3x640x640]
+[TRT] Binding 1 name=output0 is_input=0 dims=[1x5x8400]
+[TRT] Final input dims: [1x3x640x640]
+[TRT] Final output dims: [1x5x8400]
+[TRT] input bytes=4915200, output bytes=168000, output_count=42000
+[TRT] Detector initialized.
+[Serial] Opened /dev/gimbal @115200
+No protocol specified
+Unable to init server: Could not connect: Connection refused
+terminate called after throwing an instance of 'cv::Exception'
+  what():  OpenCV(4.5.4) /home/h/src/opencv/modules/highgui/src/window_gtk.cpp:635: error: (-2:Unspecified error) Can't initialize GTK backend in function 'cvInitSystem'
+
+bash: line 1:  3976 Aborted                 (core dumped) '/home/h/dart_detect/build/nn_bbox_trt8_cuda' '/home/h/dart_detect/config/vision.yaml'
+[screen] program exited with code: 134

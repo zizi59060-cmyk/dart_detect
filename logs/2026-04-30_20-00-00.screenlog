@@ -1,0 +1,351 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch
+[Camera] Opening device 0 api=200
+[Camera] OK. Frame=1280x720
+[TensorRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[TRT] Binding 0 name=images is_input=1 dims=[1x3x640x640]
+[TRT] Binding 1 name=output0 is_input=0 dims=[1x5x8400]
+[TRT] Final input dims: [1x3x640x640]
+[TRT] Final output dims: [1x5x8400]
+[TRT] input bytes=4915200, output bytes=168000, output_count=42000
+[TRT] Detector initialized.
+[Serial] Opened /dev/gimbal @115200
+[Main] Started.
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Serial] write failed, n=-1
+[Serial] Send failed, close and wait reconnect.
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Failed to open /dev/gimbal
+[Target] lost
+[Target] lost
+[Serial] Trying reconnect: /dev/gimbal @115200
+[Serial] Opened /dev/gimbal @115200
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost
+[Target] lost

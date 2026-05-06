@@ -1,0 +1,175 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch
+[Camera] Opening device 0 api=200
+[Camera] OK. Frame=1280x720
+[TensorRT] Using an engine plan file across different models of devices is not recommended and is likely to affect performance or even cause errors.
+[TRT] Binding 0 name=images is_input=1 dims=[1x3x640x640]
+[TRT] Binding 1 name=output0 is_input=0 dims=[1x5x8400]
+[TRT] Final input dims: [1x3x640x640]
+[TRT] Final output dims: [1x5x8400]
+[TRT] input bytes=4915200, output bytes=168000, output_count=42000
+[TRT] Detector initialized.
+[Serial] Opened /dev/gimbal @115200
+[Main] Started.
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.88642 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.884039 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.881615 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.881615 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.883236 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.880797 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.884039 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.880797 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=23 bbox_h=23 z_from_w=5.25285 z_from_h=5.22349 z=5.23817
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.884838 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.878314 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.880797 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.883236 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[Target] dist=5.35755 dir=ru score=0.881615 xyz=(1.45545, 0.462775, 5.35755) intrinsic=1 bbox=(837, 321, 22, 23)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.883236 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Target] dist=5.47627 dir=ru score=0.881615 xyz=(1.4877, 0.471662, 5.47627) intrinsic=1 bbox=(837, 321, 22, 22)
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=23 z_from_w=5.49162 z_from_h=5.22349 z=5.35755
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[PoseDebug] fx=2013.59 fy=2002.34 target_w=0.06 target_h=0.06 bbox_w=22 bbox_h=22 z_from_w=5.49162 z_from_h=5.46092 z=5.47627
+[Main] Exit.
+[screen] program exited with code: 0

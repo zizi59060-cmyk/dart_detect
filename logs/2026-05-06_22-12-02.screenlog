@@ -1,0 +1,2110 @@
+[Config] Loaded: /home/h/dart_detect/config/vision.yaml
+[Config] pose.method=intrinsic_bbox, direction.method=pixel_center, detector.output_layout=yolo_5_ch, z_filter=(0.5, 50)
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
+[Camera] Opening device 0 api=200
+[ WARN:0] global /home/h/src/opencv/modules/videoio/src/cap_v4l.cpp (890) open VIDEOIO(V4L2:/dev/video0): can't open camera by index
+[Camera] Failed to open camera.
+[Main] Camera open failed, retrying...
