@@ -157,6 +157,19 @@ depend:
 .PHONY : depend
 
 #=============================================================================
+# Target rules for targets named video_infer_test_cv
+
+# Build rule for target.
+video_infer_test_cv: cmake_check_build_system
+	$(MAKE) -f CMakeFiles/Makefile2 video_infer_test_cv
+.PHONY : video_infer_test_cv
+
+# fast build rule for target.
+video_infer_test_cv/fast:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/build
+.PHONY : video_infer_test_cv/fast
+
+#=============================================================================
 # Target rules for targets named video_infer_test
 
 # Build rule for target.
@@ -188,6 +201,7 @@ src/app_config.o: src/app_config.cpp.o
 
 # target to build an object file
 src/app_config.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/app_config.cpp.o
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/app_config.cpp.o
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/app_config.cpp.o
 .PHONY : src/app_config.cpp.o
@@ -198,6 +212,7 @@ src/app_config.i: src/app_config.cpp.i
 
 # target to preprocess a source file
 src/app_config.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/app_config.cpp.i
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/app_config.cpp.i
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/app_config.cpp.i
 .PHONY : src/app_config.cpp.i
@@ -208,6 +223,7 @@ src/app_config.s: src/app_config.cpp.s
 
 # target to generate assembly for a file
 src/app_config.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/app_config.cpp.s
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/app_config.cpp.s
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/app_config.cpp.s
 .PHONY : src/app_config.cpp.s
@@ -245,6 +261,7 @@ src/crc16.o: src/crc16.cpp.o
 
 # target to build an object file
 src/crc16.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/crc16.cpp.o
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/crc16.cpp.o
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/crc16.cpp.o
 .PHONY : src/crc16.cpp.o
@@ -255,6 +272,7 @@ src/crc16.i: src/crc16.cpp.i
 
 # target to preprocess a source file
 src/crc16.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/crc16.cpp.i
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/crc16.cpp.i
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/crc16.cpp.i
 .PHONY : src/crc16.cpp.i
@@ -265,6 +283,7 @@ src/crc16.s: src/crc16.cpp.s
 
 # target to generate assembly for a file
 src/crc16.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/crc16.cpp.s
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/crc16.cpp.s
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/crc16.cpp.s
 .PHONY : src/crc16.cpp.s
@@ -305,6 +324,7 @@ src/debug_draw.o: src/debug_draw.cpp.o
 
 # target to build an object file
 src/debug_draw.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/debug_draw.cpp.o
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/debug_draw.cpp.o
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/debug_draw.cpp.o
 .PHONY : src/debug_draw.cpp.o
@@ -315,6 +335,7 @@ src/debug_draw.i: src/debug_draw.cpp.i
 
 # target to preprocess a source file
 src/debug_draw.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/debug_draw.cpp.i
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/debug_draw.cpp.i
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/debug_draw.cpp.i
 .PHONY : src/debug_draw.cpp.i
@@ -325,6 +346,7 @@ src/debug_draw.s: src/debug_draw.cpp.s
 
 # target to generate assembly for a file
 src/debug_draw.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/debug_draw.cpp.s
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/debug_draw.cpp.s
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/debug_draw.cpp.s
 .PHONY : src/debug_draw.cpp.s
@@ -335,6 +357,7 @@ src/direction_solver.o: src/direction_solver.cpp.o
 
 # target to build an object file
 src/direction_solver.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/direction_solver.cpp.o
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/direction_solver.cpp.o
 .PHONY : src/direction_solver.cpp.o
@@ -345,6 +368,7 @@ src/direction_solver.i: src/direction_solver.cpp.i
 
 # target to preprocess a source file
 src/direction_solver.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/direction_solver.cpp.i
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.i
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/direction_solver.cpp.i
 .PHONY : src/direction_solver.cpp.i
@@ -355,6 +379,7 @@ src/direction_solver.s: src/direction_solver.cpp.s
 
 # target to generate assembly for a file
 src/direction_solver.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/direction_solver.cpp.s
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.s
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/direction_solver.cpp.s
 .PHONY : src/direction_solver.cpp.s
@@ -392,6 +417,7 @@ src/pose_estimator.o: src/pose_estimator.cpp.o
 
 # target to build an object file
 src/pose_estimator.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/pose_estimator.cpp.o
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/pose_estimator.cpp.o
 .PHONY : src/pose_estimator.cpp.o
@@ -402,6 +428,7 @@ src/pose_estimator.i: src/pose_estimator.cpp.i
 
 # target to preprocess a source file
 src/pose_estimator.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/pose_estimator.cpp.i
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.i
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/pose_estimator.cpp.i
 .PHONY : src/pose_estimator.cpp.i
@@ -412,6 +439,7 @@ src/pose_estimator.s: src/pose_estimator.cpp.s
 
 # target to generate assembly for a file
 src/pose_estimator.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/pose_estimator.cpp.s
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.s
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/pose_estimator.cpp.s
 .PHONY : src/pose_estimator.cpp.s
@@ -442,6 +470,39 @@ src/serial_bridge.s: src/serial_bridge.cpp.s
 src/serial_bridge.cpp.s:
 	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/serial_bridge.cpp.s
 .PHONY : src/serial_bridge.cpp.s
+
+src/traditional_cv_detector.o: src/traditional_cv_detector.cpp.o
+
+.PHONY : src/traditional_cv_detector.o
+
+# target to build an object file
+src/traditional_cv_detector.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/traditional_cv_detector.cpp.o
+	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o
+	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/traditional_cv_detector.cpp.o
+.PHONY : src/traditional_cv_detector.cpp.o
+
+src/traditional_cv_detector.i: src/traditional_cv_detector.cpp.i
+
+.PHONY : src/traditional_cv_detector.i
+
+# target to preprocess a source file
+src/traditional_cv_detector.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/traditional_cv_detector.cpp.i
+	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.i
+	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/traditional_cv_detector.cpp.i
+.PHONY : src/traditional_cv_detector.cpp.i
+
+src/traditional_cv_detector.s: src/traditional_cv_detector.cpp.s
+
+.PHONY : src/traditional_cv_detector.s
+
+# target to generate assembly for a file
+src/traditional_cv_detector.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/traditional_cv_detector.cpp.s
+	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.s
+	$(MAKE) -f CMakeFiles/nn_bbox_trt8_cuda.dir/build.make CMakeFiles/nn_bbox_trt8_cuda.dir/src/traditional_cv_detector.cpp.s
+.PHONY : src/traditional_cv_detector.cpp.s
 
 src/trt8_yolo_detector.o: src/trt8_yolo_detector.cpp.o
 
@@ -500,6 +561,33 @@ src/video_infer_test.cpp.s:
 	$(MAKE) -f CMakeFiles/video_infer_test.dir/build.make CMakeFiles/video_infer_test.dir/src/video_infer_test.cpp.s
 .PHONY : src/video_infer_test.cpp.s
 
+src/video_infer_test_cv.o: src/video_infer_test_cv.cpp.o
+
+.PHONY : src/video_infer_test_cv.o
+
+# target to build an object file
+src/video_infer_test_cv.cpp.o:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/video_infer_test_cv.cpp.o
+.PHONY : src/video_infer_test_cv.cpp.o
+
+src/video_infer_test_cv.i: src/video_infer_test_cv.cpp.i
+
+.PHONY : src/video_infer_test_cv.i
+
+# target to preprocess a source file
+src/video_infer_test_cv.cpp.i:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/video_infer_test_cv.cpp.i
+.PHONY : src/video_infer_test_cv.cpp.i
+
+src/video_infer_test_cv.s: src/video_infer_test_cv.cpp.s
+
+.PHONY : src/video_infer_test_cv.s
+
+# target to generate assembly for a file
+src/video_infer_test_cv.cpp.s:
+	$(MAKE) -f CMakeFiles/video_infer_test_cv.dir/build.make CMakeFiles/video_infer_test_cv.dir/src/video_infer_test_cv.cpp.s
+.PHONY : src/video_infer_test_cv.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -511,6 +599,7 @@ help:
 	@echo "... list_install_components"
 	@echo "... rebuild_cache"
 	@echo "... edit_cache"
+	@echo "... video_infer_test_cv"
 	@echo "... install/local"
 	@echo "... video_infer_test"
 	@echo "... nn_bbox_trt8_cuda"
@@ -541,12 +630,18 @@ help:
 	@echo "... src/serial_bridge.o"
 	@echo "... src/serial_bridge.i"
 	@echo "... src/serial_bridge.s"
+	@echo "... src/traditional_cv_detector.o"
+	@echo "... src/traditional_cv_detector.i"
+	@echo "... src/traditional_cv_detector.s"
 	@echo "... src/trt8_yolo_detector.o"
 	@echo "... src/trt8_yolo_detector.i"
 	@echo "... src/trt8_yolo_detector.s"
 	@echo "... src/video_infer_test.o"
 	@echo "... src/video_infer_test.i"
 	@echo "... src/video_infer_test.s"
+	@echo "... src/video_infer_test_cv.o"
+	@echo "... src/video_infer_test_cv.i"
+	@echo "... src/video_infer_test_cv.s"
 .PHONY : help
 
 

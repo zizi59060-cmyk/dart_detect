@@ -131,6 +131,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 
 # Dependency information for all targets:
 set(CMAKE_DEPEND_INFO_FILES
+  "CMakeFiles/video_infer_test_cv.dir/DependInfo.cmake"
   "CMakeFiles/video_infer_test.dir/DependInfo.cmake"
   "CMakeFiles/nn_bbox_trt8_cuda.dir/DependInfo.cmake"
   )

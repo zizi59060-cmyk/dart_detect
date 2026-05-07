@@ -1,6 +1,7 @@
 #include "nn_bbox_trt8_cuda/app_config.hpp"
 #include "nn_bbox_trt8_cuda/camera.hpp"
 #include "nn_bbox_trt8_cuda/trt8_yolo_detector.hpp"
+#include "nn_bbox_trt8_cuda/traditional_cv_detector.hpp"
 #include "nn_bbox_trt8_cuda/pose_estimator.hpp"
 #include "nn_bbox_trt8_cuda/serial_bridge.hpp"
 
@@ -10,6 +11,7 @@
 #include <chrono>
 #include <cmath>
 #include <iostream>
+#include <memory>
 #include <thread>
 #include <vector>
 
@@ -21,6 +23,18 @@ static float calcErrorX(const Detection& det, int image_w) {
 
 static float calcErrorY(const Detection& det, int image_h) {
     return det.center_y - image_h * 0.5f;
+}
+
+static bool isTraditionalCvBackend(const std::string& backend) {
+    return backend == "traditional_cv" ||
+           backend == "cv" ||
+           backend == "traditional";
+}
+
+static bool isNeuralBackend(const std::string& backend) {
+    return backend == "tensorrt" ||
+           backend == "nn" ||
+           backend == "neural_network";
 }
 
 static std::vector<TargetForSend> buildSendTargets(
@@ -116,8 +130,21 @@ static void drawSendTargets(cv::Mat& frame, const std::vector<TargetForSend>& ta
         );
     }
 
-    cv::line(frame, cv::Point(frame.cols / 2, 0), cv::Point(frame.cols / 2, frame.rows), cv::Scalar(0, 0, 255), 1);
-    cv::line(frame, cv::Point(0, frame.rows / 2), cv::Point(frame.cols, frame.rows / 2), cv::Scalar(0, 0, 255), 1);
+    cv::line(
+        frame,
+        cv::Point(frame.cols / 2, 0),
+        cv::Point(frame.cols / 2, frame.rows),
+        cv::Scalar(0, 0, 255),
+        1
+    );
+
+    cv::line(
+        frame,
+        cv::Point(0, frame.rows / 2),
+        cv::Point(frame.cols, frame.rows / 2),
+        cv::Scalar(0, 0, 255),
+        1
+    );
 }
 
 int main(int argc, char** argv) {
@@ -141,10 +168,32 @@ int main(int argc, char** argv) {
         std::this_thread::sleep_for(std::chrono::milliseconds(1000));
     }
 
-    Trt8YoloDetector detector(cfg.detector);
+    std::unique_ptr<Trt8YoloDetector> nn_detector;
+    std::unique_ptr<TraditionalCvDetector> cv_detector;
 
-    if (!detector.init()) {
-        std::cerr << "[Main] Detector init failed." << std::endl;
+    if (isTraditionalCvBackend(cfg.detector.backend)) {
+        cv_detector = std::make_unique<TraditionalCvDetector>(cfg.traditional_cv);
+
+        if (!cv_detector->init()) {
+            std::cerr << "[Main] Traditional CV detector init failed." << std::endl;
+            return 2;
+        }
+
+        std::cout << "[Main] Detector backend: traditional_cv" << std::endl;
+    } else if (isNeuralBackend(cfg.detector.backend)) {
+        nn_detector = std::make_unique<Trt8YoloDetector>(cfg.detector);
+
+        if (!nn_detector->init()) {
+            std::cerr << "[Main] TensorRT detector init failed." << std::endl;
+            return 2;
+        }
+
+        std::cout << "[Main] Detector backend: tensorrt" << std::endl;
+    } else {
+        std::cerr << "[Main] Unknown detector.backend: "
+                  << cfg.detector.backend
+                  << ". Use \"tensorrt\" or \"traditional_cv\"."
+                  << std::endl;
         return 2;
     }
 
@@ -177,7 +226,13 @@ int main(int argc, char** argv) {
             continue;
         }
 
-        std::vector<Detection> detections = detector.detectAll(frame);
+        std::vector<Detection> detections;
+
+        if (cv_detector) {
+            detections = cv_detector->detectAll(frame);
+        } else if (nn_detector) {
+            detections = nn_detector->detectAll(frame);
+        }
 
         std::vector<TargetForSend> send_targets = buildSendTargets(
             detections,
@@ -252,7 +307,8 @@ int main(int argc, char** argv) {
         }
 
         if (cfg.debug.print_log && frame_id % 10 == 0) {
-            std::cout << "[TargetSend] count=" << static_cast<int>(target_count)
+            std::cout << "[TargetSend] backend=" << cfg.detector.backend
+                      << " count=" << static_cast<int>(target_count)
                       << " z1=" << z1
                       << " ex1=" << error_x1
                       << " ey1=" << error_y1
@@ -270,7 +326,8 @@ int main(int argc, char** argv) {
             std::snprintf(
                 text,
                 sizeof(text),
-                "count=%d | z1=%.2f ex1=%.1f ey1=%.1f | z2=%.2f ex2=%.1f ey2=%.1f",
+                "backend=%s | count=%d | z1=%.2f ex1=%.1f ey1=%.1f | z2=%.2f ex2=%.1f ey2=%.1f",
+                cfg.detector.backend.c_str(),
                 static_cast<int>(target_count),
                 z1,
                 error_x1,

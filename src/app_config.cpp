@@ -107,6 +107,7 @@ bool AppConfig::load(const std::string& path) {
     serial.reconnect_interval_ms = readInt(s, "reconnect_interval_ms", serial.reconnect_interval_ms);
 
     auto d = fs["detector"];
+    detector.backend = readString(d, "backend", detector.backend);
     detector.engine_path = readString(d, "engine_path", detector.engine_path);
     detector.input_width = readInt(d, "input_width", detector.input_width);
     detector.input_height = readInt(d, "input_height", detector.input_height);
@@ -117,6 +118,15 @@ bool AppConfig::load(const std::string& path) {
     detector.nms_threshold = readFloat(d, "nms_threshold", detector.nms_threshold);
     detector.max_detections = readInt(d, "max_detections", detector.max_detections);
     detector.target_class_id = readInt(d, "target_class_id", detector.target_class_id);
+
+    auto cvd = fs["traditional_cv"];
+    traditional_cv.d_threshold = readInt(cvd, "d_threshold", traditional_cv.d_threshold);
+    traditional_cv.one_one_diff = readFloat(cvd, "one_one_diff", traditional_cv.one_one_diff);
+    traditional_cv.min_area = readFloat(cvd, "min_area", traditional_cv.min_area);
+    traditional_cv.blur_size = readInt(cvd, "blur_size", traditional_cv.blur_size);
+    traditional_cv.morph_size = readInt(cvd, "morph_size", traditional_cv.morph_size);
+    traditional_cv.max_detections = readInt(cvd, "max_detections", traditional_cv.max_detections);
+    traditional_cv.show_mask = readInt(cvd, "show_mask", traditional_cv.show_mask ? 1 : 0) != 0;
 
     auto p = fs["pose"];
     pose.method = readString(p, "method", pose.method);
@@ -141,10 +151,21 @@ bool AppConfig::load(const std::string& path) {
     debug.print_log = readInt(dbg, "print_log", debug.print_log ? 1 : 0) != 0;
 
     std::cout << "[Config] Loaded: " << path << std::endl;
-    std::cout << "[Config] pose.method=" << pose.method
-              << ", direction.method=" << direction.method
+
+    std::cout << "[Config] detector.backend=" << detector.backend
               << ", detector.output_layout=" << detector.output_layout
+              << ", pose.method=" << pose.method
+              << ", direction.method=" << direction.method
               << ", z_filter=(" << pose.min_z << ", " << pose.max_z << ")"
+              << std::endl;
+
+    std::cout << "[Config] traditional_cv: d_threshold=" << traditional_cv.d_threshold
+              << ", one_one_diff=" << traditional_cv.one_one_diff
+              << ", min_area=" << traditional_cv.min_area
+              << ", blur_size=" << traditional_cv.blur_size
+              << ", morph_size=" << traditional_cv.morph_size
+              << ", max_detections=" << traditional_cv.max_detections
+              << ", show_mask=" << traditional_cv.show_mask
               << std::endl;
 
     return true;

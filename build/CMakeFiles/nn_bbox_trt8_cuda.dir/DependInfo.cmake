@@ -94,6 +94,7 @@ set(CMAKE_DEPENDS_CHECK_CXX
   "/home/h/dart_detect/src/main.cpp" "/home/h/dart_detect/build/CMakeFiles/nn_bbox_trt8_cuda.dir/src/main.cpp.o"
   "/home/h/dart_detect/src/pose_estimator.cpp" "/home/h/dart_detect/build/CMakeFiles/nn_bbox_trt8_cuda.dir/src/pose_estimator.cpp.o"
   "/home/h/dart_detect/src/serial_bridge.cpp" "/home/h/dart_detect/build/CMakeFiles/nn_bbox_trt8_cuda.dir/src/serial_bridge.cpp.o"
+  "/home/h/dart_detect/src/traditional_cv_detector.cpp" "/home/h/dart_detect/build/CMakeFiles/nn_bbox_trt8_cuda.dir/src/traditional_cv_detector.cpp.o"
   "/home/h/dart_detect/src/trt8_yolo_detector.cpp" "/home/h/dart_detect/build/CMakeFiles/nn_bbox_trt8_cuda.dir/src/trt8_yolo_detector.cpp.o"
   )
 set(CMAKE_CXX_COMPILER_ID "GNU")

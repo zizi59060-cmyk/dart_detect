@@ -91,6 +91,7 @@ set(CMAKE_DEPENDS_CHECK_CXX
   "/home/h/dart_detect/src/debug_draw.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/debug_draw.cpp.o"
   "/home/h/dart_detect/src/direction_solver.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o"
   "/home/h/dart_detect/src/pose_estimator.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o"
+  "/home/h/dart_detect/src/traditional_cv_detector.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o"
   "/home/h/dart_detect/src/trt8_yolo_detector.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.o"
   "/home/h/dart_detect/src/video_infer_test.cpp" "/home/h/dart_detect/build/CMakeFiles/video_infer_test.dir/src/video_infer_test.cpp.o"
   )

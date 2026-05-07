@@ -9,6 +9,7 @@ file(REMOVE_RECURSE
   "CMakeFiles/nn_bbox_trt8_cuda.dir/src/main.cpp.o"
   "CMakeFiles/nn_bbox_trt8_cuda.dir/src/pose_estimator.cpp.o"
   "CMakeFiles/nn_bbox_trt8_cuda.dir/src/serial_bridge.cpp.o"
+  "CMakeFiles/nn_bbox_trt8_cuda.dir/src/traditional_cv_detector.cpp.o"
   "CMakeFiles/nn_bbox_trt8_cuda.dir/src/trt8_yolo_detector.cpp.o"
   "nn_bbox_trt8_cuda"
   "nn_bbox_trt8_cuda.pdb"

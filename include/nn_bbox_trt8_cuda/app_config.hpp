@@ -28,6 +28,11 @@ struct SerialConfig {
 };
 
 struct DetectorConfig {
+    // 检测后端开关：
+    //   "tensorrt" / "nn" / "neural_network" 使用 TensorRT 神经网络
+    //   "traditional_cv" / "cv" / "traditional" 使用传统视觉
+    std::string backend = "tensorrt";
+
     std::string engine_path = "/home/h/dart_detect/best.engine";
     int input_width = 640;
     int input_height = 640;
@@ -47,6 +52,21 @@ struct DetectorConfig {
     int target_class_id = -1;
 };
 
+struct TraditionalCvConfig {
+    // 参考 WUST-RM/wust_dart_vision 的 light_detector：
+    // diff = G - max(R, B), 然后二值化
+    int d_threshold = 15;
+    float one_one_diff = 0.7f;
+    float min_area = 10.0f;
+
+    // 可选抗噪参数；0 或 1 表示不启用
+    int blur_size = 0;
+    int morph_size = 0;
+
+    int max_detections = 20;
+    bool show_mask = false;
+};
+
 struct PoseConfig {
     std::string method = "intrinsic_bbox";
 
@@ -57,7 +77,7 @@ struct PoseConfig {
     float min_bbox_size_px = 2.0f;
     float max_distance_m = 80.0f;
 
-    // 新增：只有 z 满足 min_z < z < max_z 才发送给下位机
+    // 只有 z 满足 min_z < z < max_z 才发送给下位机
     float min_z = 0.5f;
     float max_z = 50.0f;
 };
@@ -83,6 +103,7 @@ struct AppConfig {
     CameraIntrinsicConfig camera_intrinsic;
     SerialConfig serial;
     DetectorConfig detector;
+    TraditionalCvConfig traditional_cv;
     PoseConfig pose;
     DirectionConfig direction;
     DebugConfig debug;

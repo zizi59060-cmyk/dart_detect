@@ -148,9 +148,22 @@ CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/h/dart_detect/src/trt8_yolo_detector.cpp -o CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.s
 
+CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o: CMakeFiles/video_infer_test.dir/flags.make
+CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o: ../src/traditional_cv_detector.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o"
+	/usr/bin/c++  $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -o CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o -c /home/h/dart_detect/src/traditional_cv_detector.cpp
+
+CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/h/dart_detect/src/traditional_cv_detector.cpp > CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.i
+
+CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/h/dart_detect/src/traditional_cv_detector.cpp -o CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.s
+
 CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o: CMakeFiles/video_infer_test.dir/flags.make
 CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o: ../src/cuda/cuda_preprocess.cu
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CUDA object CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CUDA object CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o"
 	/usr/local/cuda-11.4/bin/nvcc  $(CUDA_DEFINES) $(CUDA_INCLUDES) $(CUDA_FLAGS) -x cu -dc /home/h/dart_detect/src/cuda/cuda_preprocess.cu -o CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o
 
 CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.i: cmake_force
@@ -170,6 +183,7 @@ video_infer_test_OBJECTS = \
 "CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.o" \
+"CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o"
 
 # External object files for target video_infer_test
@@ -182,79 +196,38 @@ CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.o
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/build.make
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_gapi.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_stitching.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_aruco.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_barcode.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_bgsegm.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_bioinspired.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_ccalib.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudabgsegm.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudafeatures2d.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaobjdetect.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudastereo.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_dnn_objdetect.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_dnn_superres.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_dpm.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_face.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_freetype.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_fuzzy.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_hfs.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_img_hash.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_intensity_transform.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_line_descriptor.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_mcc.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_quality.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_rapid.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_reg.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_rgbd.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_saliency.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_stereo.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_structured_light.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_superres.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_surface_matching.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_tracking.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_videostab.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_wechat_qrcode.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_xfeatures2d.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_xobjdetect.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_xphoto.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvinfer.so
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/local/cuda-11.4/targets/aarch64-linux/lib/libcudart.so
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvinfer_plugin.so
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvonnxparser.so
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_shape.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_highgui.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_datasets.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_plot.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_text.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_ml.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_phase_unwrapping.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudacodec.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_videoio.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaoptflow.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudalegacy.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudawarping.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_optflow.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_ximgproc.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_video.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_imgcodecs.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_objdetect.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_calib3d.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_dnn.so.4.5.4
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so.4.5.4
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudawarping.so.4.5.4
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudawarping.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaarithm.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_dnn.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_calib3d.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_videoio.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_highgui.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_imgproc.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_core.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvinfer.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvinfer_plugin.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/lib/aarch64-linux-gnu/libnvonnxparser.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /usr/local/cuda-11.4/targets/aarch64-linux/lib/libcudart.so
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_imgcodecs.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_features2d.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_flann.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_photo.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudafilters.so.4.5.4
-CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_imgproc.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudaarithm.so.4.5.4
+CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_imgproc.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_core.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: /home/h/src/opencv/build/lib/libopencv_cudev.so.4.5.4
 CMakeFiles/video_infer_test.dir/cmake_device_link.o: CMakeFiles/video_infer_test.dir/dlink.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Linking CUDA device code CMakeFiles/video_infer_test.dir/cmake_device_link.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CUDA device code CMakeFiles/video_infer_test.dir/cmake_device_link.o"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/video_infer_test.dir/dlink.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -271,6 +244,7 @@ video_infer_test_OBJECTS = \
 "CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.o" \
+"CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o" \
 "CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o"
 
 # External object files for target video_infer_test
@@ -283,80 +257,39 @@ video_infer_test: CMakeFiles/video_infer_test.dir/src/debug_draw.cpp.o
 video_infer_test: CMakeFiles/video_infer_test.dir/src/direction_solver.cpp.o
 video_infer_test: CMakeFiles/video_infer_test.dir/src/pose_estimator.cpp.o
 video_infer_test: CMakeFiles/video_infer_test.dir/src/trt8_yolo_detector.cpp.o
+video_infer_test: CMakeFiles/video_infer_test.dir/src/traditional_cv_detector.cpp.o
 video_infer_test: CMakeFiles/video_infer_test.dir/src/cuda/cuda_preprocess.cu.o
 video_infer_test: CMakeFiles/video_infer_test.dir/build.make
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_gapi.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_stitching.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_aruco.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_barcode.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_bgsegm.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_bioinspired.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_ccalib.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudabgsegm.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudafeatures2d.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaobjdetect.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudastereo.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_dnn_objdetect.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_dnn_superres.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_dpm.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_face.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_freetype.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_fuzzy.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_hfs.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_img_hash.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_intensity_transform.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_line_descriptor.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_mcc.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_quality.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_rapid.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_reg.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_rgbd.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_saliency.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_stereo.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_structured_light.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_superres.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_surface_matching.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_tracking.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_videostab.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_wechat_qrcode.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_xfeatures2d.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_xobjdetect.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_xphoto.so.4.5.4
-video_infer_test: /usr/lib/aarch64-linux-gnu/libnvinfer.so
-video_infer_test: /usr/local/cuda-11.4/targets/aarch64-linux/lib/libcudart.so
-video_infer_test: /usr/lib/aarch64-linux-gnu/libnvinfer_plugin.so
-video_infer_test: /usr/lib/aarch64-linux-gnu/libnvonnxparser.so
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_shape.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_highgui.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_datasets.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_plot.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_text.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_ml.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_phase_unwrapping.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudacodec.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_videoio.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaoptflow.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudalegacy.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudawarping.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_optflow.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_ximgproc.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_video.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_imgcodecs.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_objdetect.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_calib3d.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_dnn.so.4.5.4
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so.4.5.4
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudawarping.so.4.5.4
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudawarping.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaarithm.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_dnn.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_calib3d.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_videoio.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_highgui.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_imgproc.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_core.so
+video_infer_test: /usr/lib/aarch64-linux-gnu/libnvinfer.so
+video_infer_test: /usr/lib/aarch64-linux-gnu/libnvinfer_plugin.so
+video_infer_test: /usr/lib/aarch64-linux-gnu/libnvonnxparser.so
+video_infer_test: /usr/local/cuda-11.4/targets/aarch64-linux/lib/libcudart.so
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_imgcodecs.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_features2d.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_flann.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_photo.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaimgproc.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudafilters.so.4.5.4
-video_infer_test: /home/h/src/opencv/build/lib/libopencv_imgproc.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudaarithm.so.4.5.4
+video_infer_test: /home/h/src/opencv/build/lib/libopencv_imgproc.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_core.so.4.5.4
 video_infer_test: /home/h/src/opencv/build/lib/libopencv_cudev.so.4.5.4
 video_infer_test: CMakeFiles/video_infer_test.dir/cmake_device_link.o
 video_infer_test: CMakeFiles/video_infer_test.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Linking CXX executable video_infer_test"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/home/h/dart_detect/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Linking CXX executable video_infer_test"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/video_infer_test.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

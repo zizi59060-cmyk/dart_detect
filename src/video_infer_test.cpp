@@ -140,6 +140,57 @@ static std::string packetToHexString(const VisionToMcuPacket& packet) {
     return oss.str();
 }
 
+static void drawRawDetections(
+    cv::Mat& frame,
+    const std::vector<Detection>& detections
+) {
+    for (const auto& det : detections) {
+        if (!det.valid) {
+            continue;
+        }
+
+        cv::rectangle(
+            frame,
+            det.bbox,
+            cv::Scalar(0, 180, 255),
+            1
+        );
+
+        cv::circle(
+            frame,
+            cv::Point(
+                static_cast<int>(det.center_x),
+                static_cast<int>(det.center_y)
+            ),
+            3,
+            cv::Scalar(0, 180, 255),
+            -1
+        );
+
+        char text[128];
+        std::snprintf(
+            text,
+            sizeof(text),
+            "raw score=%.2f cls=%d",
+            det.score,
+            det.class_id
+        );
+
+        cv::putText(
+            frame,
+            text,
+            cv::Point(
+                static_cast<int>(det.bbox.x),
+                std::max(15, static_cast<int>(det.bbox.y) - 5)
+            ),
+            cv::FONT_HERSHEY_SIMPLEX,
+            0.45,
+            cv::Scalar(0, 180, 255),
+            1
+        );
+    }
+}
+
 static void drawSendTargets(
     cv::Mat& frame,
     const std::vector<TargetForSend>& targets
@@ -226,7 +277,19 @@ int main(int argc, char** argv) {
 
     std::cout << "[VideoInferTest] Config: " << config_path << std::endl;
     std::cout << "[VideoInferTest] Video : " << video_path << std::endl;
-    std::cout << "[VideoInferTest] Engine: " << cfg.detector.engine_path << std::endl;
+    std::cout << "[VideoInferTest] Backend: tensorrt" << std::endl;
+    std::cout << "[VideoInferTest] Engine : " << cfg.detector.engine_path << std::endl;
+    std::cout << "[VideoInferTest] input_width=" << cfg.detector.input_width
+              << " input_height=" << cfg.detector.input_height
+              << " output_layout=" << cfg.detector.output_layout
+              << " bbox_format=" << cfg.detector.bbox_format
+              << " coords_normalized=" << cfg.detector.coords_normalized
+              << " conf_threshold=" << cfg.detector.conf_threshold
+              << " nms_threshold=" << cfg.detector.nms_threshold
+              << " max_detections=" << cfg.detector.max_detections
+              << " target_class_id=" << cfg.detector.target_class_id
+              << std::endl;
+
     std::cout << "[VideoInferTest] Packet size: "
               << sizeof(VisionToMcuPacket)
               << " bytes"
@@ -254,7 +317,7 @@ int main(int argc, char** argv) {
     Trt8YoloDetector detector(cfg.detector);
 
     if (!detector.init()) {
-        std::cerr << "[VideoInferTest] Detector init failed." << std::endl;
+        std::cerr << "[VideoInferTest] TensorRT detector init failed." << std::endl;
         return 3;
     }
 
@@ -269,6 +332,10 @@ int main(int argc, char** argv) {
 
     int frame_id = 0;
     int frame_has_target_count = 0;
+
+    double total_infer_ms = 0.0;
+    double max_infer_ms = 0.0;
+    double min_infer_ms = 1e9;
 
     auto t_start = std::chrono::steady_clock::now();
 
@@ -331,9 +398,14 @@ int main(int argc, char** argv) {
         auto t1 = std::chrono::steady_clock::now();
         double infer_ms = std::chrono::duration<double, std::milli>(t1 - t0).count();
 
+        total_infer_ms += infer_ms;
+        max_infer_ms = std::max(max_infer_ms, infer_ms);
+        min_infer_ms = std::min(min_infer_ms, infer_ms);
+
         if (frame_id % 10 == 0) {
             std::cout << "[Frame " << frame_id << "] "
-                      << "raw_det=" << detections.size()
+                      << "backend=tensorrt"
+                      << " raw_det=" << detections.size()
                       << " send_count=" << static_cast<int>(target_count)
                       << " z1=" << z1
                       << " ex1=" << error_x1
@@ -354,13 +426,14 @@ int main(int argc, char** argv) {
         }
 
         if (cfg.debug.draw_result || cfg.debug.show_image) {
+            drawRawDetections(frame, detections);
             drawSendTargets(frame, send_targets);
 
             char packet_text[512];
             std::snprintf(
                 packet_text,
                 sizeof(packet_text),
-                "count=%d | z1=%.2f ex1=%.1f ey1=%.1f | z2=%.2f ex2=%.1f ey2=%.1f | crc=0x%04X",
+                "backend=tensorrt | count=%d | z1=%.2f ex1=%.1f ey1=%.1f | z2=%.2f ex2=%.1f ey2=%.1f | crc=0x%04X",
                 static_cast<int>(target_count),
                 z1,
                 error_x1,
@@ -420,7 +493,17 @@ int main(int argc, char** argv) {
     auto t_end = std::chrono::steady_clock::now();
     double total_sec = std::chrono::duration<double>(t_end - t_start).count();
 
-    std::cout << "\n========== Video Infer Summary ==========" << std::endl;
+    double avg_infer_ms = frame_id > 0
+        ? total_infer_ms / static_cast<double>(frame_id)
+        : 0.0;
+
+    if (frame_id == 0) {
+        min_infer_ms = 0.0;
+    }
+
+    std::cout << "\n========== Video Infer TensorRT Summary ==========" << std::endl;
+    std::cout << "Backend                : tensorrt" << std::endl;
+    std::cout << "Engine                 : " << cfg.detector.engine_path << std::endl;
     std::cout << "Processed frames       : " << frame_id << std::endl;
     std::cout << "Frames with send target: " << frame_has_target_count << std::endl;
     std::cout << "Target frame ratio     : "
@@ -430,9 +513,14 @@ int main(int argc, char** argv) {
     std::cout << "Average FPS            : "
               << (total_sec > 0.0 ? frame_id / total_sec : 0.0)
               << std::endl;
+    std::cout << "Infer ms avg/min/max   : "
+              << avg_infer_ms << " / "
+              << min_infer_ms << " / "
+              << max_infer_ms
+              << std::endl;
     std::cout << "Packet format          : SP + target_count + z1 + error_x1 + error_y1 + z2 + error_x2 + error_y2 + crc16" << std::endl;
     std::cout << "Packet bytes           : " << sizeof(VisionToMcuPacket) << std::endl;
-    std::cout << "=========================================" << std::endl;
+    std::cout << "==================================================" << std::endl;
 
     cap.release();
     cv::destroyAllWindows();
